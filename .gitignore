@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+app/.venv/
+
+# Node
+infra/node_modules/
+infra/cdk.out/
+
+# VSCode, Mac, etc.
+.DS_Store
+.idea/
+/app/.env
